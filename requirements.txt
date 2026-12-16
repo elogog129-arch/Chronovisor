@@ -1,0 +1,12 @@
+# Chronovisor runtime dependencies.
+#
+# Terminal interface (primary on Android Termux):
+textual>=1.0
+
+# Tkinter graphical interface: provided by the Python standard library on
+# Linux/Windows desktops. On Debian/Ubuntu install it with:
+#   sudo apt install python3-tk
+# On Termux there is no working Tkinter; use the terminal interface.
+
+# Development / testing (optional):
+#   python -m pip install pytest
